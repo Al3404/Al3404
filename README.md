@@ -1,16 +1,24 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.png" alt="Al3404 — Cybersecurity Auditor" width="100%">
+</p>
 
-<!--
-**Al3404/Al3404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Cybersecurity Auditor · Web Application &amp; Network Security</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Manual testing · Vulnerability research · Security tooling
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Focus
+
+- Web application security testing
+- Network security auditing
+- Manual validation of vulnerabilities
+- Building practical security tools
+
+### Featured projects
+
+- **APKHunt** — Android application security analysis
+- **HEAVEN** — Autonomous penetration testing
+- **WSTG-Scan** — Web security testing based on OWASP WSTG
